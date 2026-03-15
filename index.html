@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>英语单词记忆大师</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- 侧边导航 -->
+        <nav class="sidebar">
+            <div class="logo">
+                <span class="logo-icon">📚</span>
+                <span class="logo-text">单词大师</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item active" data-page="learn">
+                    <span class="nav-icon">📖</span>
+                    <span>学习新词</span>
+                </li>
+                <li class="nav-item" data-page="review">
+                    <span class="nav-icon">🔄</span>
+                    <span>今日复习</span>
+                    <span class="badge" id="review-count">0</span>
+                </li>
+                <li class="nav-item" data-page="hard-words">
+                    <span class="nav-icon">🔥</span>
+                    <span>难词挑战</span>
+                    <span class="badge" id="hard-words-count">0</span>
+                </li>
+                <li class="nav-item" data-page="test">
+                    <span class="nav-icon">📝</span>
+                    <span>单词测试</span>
+                </li>
+                <li class="nav-item" data-page="games">
+                    <span class="nav-icon">🎮</span>
+                    <span>记忆游戏</span>
+                </li>
+                <li class="nav-item" data-page="progress">
+                    <span class="nav-icon">📊</span>
+                    <span>学习统计</span>
+                </li>
+                <li class="nav-item" data-page="settings">
+                    <span class="nav-icon">⚙️</span>
+                    <span>设置</span>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- 主内容区 -->
+        <main class="main-content">
+            <!-- 学习新词页面 -->
+            <section class="page active" id="page-learn">
+                <header class="page-header">
+                    <h1>学习新词</h1>
+                    <div class="wordbank-selector">
+                        <label>选择词库：</label>
+                        <select id="learn-wordbank-select">
+                            <option value="all">全部词库</option>
+                            <option value="pet">PET (剑桥B1)</option>
+                            <option value="elementary">小学</option>
+                            <option value="middle">初中</option>
+                            <option value="high">高中</option>
+                            <option value="cet4">四级</option>
+                            <option value="cet6">六级</option>
+                            <optgroup label="子词库" id="learn-sublibrary-group">
+                            </optgroup>
+                        </select>
+                    </div>
+                    <div class="wordbank-selector">
+                        <label>学习数量：</label>
+                        <div class="number-input small">
+                            <button class="btn-decrease" onclick="App.adjustLearnCount(-1)">-</button>
+                            <input type="number" id="learn-count-input" value="10" min="1" max="50">
+                            <button class="btn-increase" onclick="App.adjustLearnCount(1)">+</button>
+                        </div>
+                    </div>
+                    <div class="word-count-info" id="learn-word-count-info">
+                        <span class="total-words">总单词: <strong id="learn-total-words">0</strong></span>
+                        <span class="remaining-words">剩余可学: <strong id="learn-remaining-words">0</strong></span>
+                    </div>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <span class="stat-value" id="learned-count">0</span>
+                            <span class="stat-label">已学单词</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-value" id="total-count">0</span>
+                            <span class="stat-label">单词总数</span>
+                        </div>
+                    </div>
+                </header>
+
+                <!-- 学习步骤指示器 -->
+                <div class="learn-steps" id="learn-steps">
+                    <div class="step active" data-step="1">
+                        <span class="step-number">1</span>
+                        <span class="step-label">初识</span>
+                    </div>
+                    <div class="step-line"></div>
+                    <div class="step" data-step="2">
+                        <span class="step-number">2</span>
+                        <span class="step-label">确认</span>
+                    </div>
+                    <div class="step-line"></div>
+                    <div class="step" data-step="3">
+                        <span class="step-number">3</span>
+                        <span class="step-label">巩固</span>
+                    </div>
+                </div>
+
+                <!-- 步骤1: 初识 - 显示单词，尝试回忆 -->
+                <div class="learn-step-container" id="step-1">
+                    <div class="word-intro-card">
+                        <div class="word-header-row">
+                            <span class="word-level" id="word-level">CET-4</span>
+                            <button class="audio-btn" id="play-audio-step1" title="播放发音">
+                                <span class="audio-icon">🔊</span>
+                            </button>
+                        </div>
+                        <h2 class="word-text-large" id="word-text-step1">hello</h2>
+                        <p class="word-phonetic" id="word-phonetic-step1">/həˈləʊ/</p>
+                        <p class="intro-hint">先尝试回忆这个单词的含义...</p>
+
+                        <!-- 联想记忆辅助 -->
+                        <div class="memory-associations" id="memory-associations">
+                            <div class="association-section root-section hidden" id="root-section">
+                                <span class="association-label">词根</span>
+                                <span class="root-text" id="root-text"></span>
+                            </div>
+                            <div class="association-section tip-section hidden" id="tip-section">
+                                <span class="association-label">记忆技巧</span>
+                                <span class="tip-text" id="tip-text"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card-actions">
+                        <button class="action-btn btn-secondary" id="btn-show-hint">
+                            <span class="btn-icon">💡</span>
+                            <span>提示</span>
+                        </button>
+                        <button class="action-btn btn-primary" id="btn-to-step2">
+                            <span class="btn-icon">👀</span>
+                            <span>我想起来了 / 查看释义</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 步骤2: 确认 - 选择题验证 -->
+                <div class="learn-step-container hidden" id="step-2">
+                    <div class="word-verify-card">
+                        <div class="verify-header">
+                            <span class="verify-word" id="verify-word">hello</span>
+                            <span class="verify-phonetic" id="verify-phonetic">/həˈləʊ/</span>
+                        </div>
+                        <p class="verify-question">请选择正确的释义：</p>
+                        <div class="choice-options" id="choice-options">
+                            <!-- 动态生成选项 -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 步骤3: 巩固 - 例句填空 -->
+                <div class="learn-step-container hidden" id="step-3">
+                    <div class="word-consolidate-card">
+                        <div class="consolidate-meaning" id="consolidate-meaning">
+                            <span class="meaning-word" id="consolidate-word">hello</span>
+                            <span class="meaning-text" id="consolidate-meaning-text">你好；喂</span>
+                        </div>
+
+                        <div class="fill-blank-section">
+                            <p class="fill-instruction">请将单词填入例句空白处：</p>
+                            <div class="example-sentence" id="fill-example">
+                                <!-- 动态生成带空白的例句 -->
+                            </div>
+                            <div class="fill-input-area">
+                                <input type="text" class="fill-input" id="fill-input" placeholder="输入单词" autocomplete="off">
+                                <button class="btn-primary" id="btn-check-fill">检查</button>
+                            </div>
+                            <p class="fill-feedback hidden" id="fill-feedback"></p>
+                        </div>
+
+                        <!-- 联想记忆展示区 -->
+                        <div class="full-associations" id="full-associations">
+                            <div class="assoc-row hidden" id="assoc-synonyms">
+                                <span class="assoc-label">同义词</span>
+                                <span class="assoc-content" id="synonyms-content"></span>
+                            </div>
+                            <div class="assoc-row hidden" id="assoc-antonyms">
+                                <span class="assoc-label">反义词</span>
+                                <span class="assoc-content" id="antonyms-content"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card-actions">
+                        <button class="action-btn btn-hard" id="btn-mark-hard">
+                            <span class="btn-icon">😰</span>
+                            <span>还不熟练</span>
+                        </button>
+                        <button class="action-btn btn-easy" id="btn-mark-easy">
+                            <span class="btn-icon">😊</span>
+                            <span>已掌握</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 学习完成后的测试入口 -->
+                <div class="learn-step-container hidden" id="step-complete">
+                    <div class="completion-card">
+                        <div class="completion-icon">🎉</div>
+                        <h2>本轮学习完成！</h2>
+                        <p class="completion-summary" id="completion-summary">已学习 10 个新单词</p>
+                        <div class="completion-actions">
+                            <button class="btn-outline" id="btn-skip-test">继续学习新词</button>
+                            <button class="btn-primary" id="btn-start-test">立即测试巩固</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 复习页面 -->
+            <section class="page" id="page-review">
+                <header class="page-header">
+                    <h1>今日复习</h1>
+                    <div class="wordbank-selector">
+                        <label>复习数量：</label>
+                        <div class="number-input small">
+                            <button class="btn-decrease" onclick="App.adjustReviewCount(-1)">-</button>
+                            <input type="number" id="review-count-input" value="10" min="1" max="50">
+                            <button class="btn-increase" onclick="App.adjustReviewCount(1)">+</button>
+                        </div>
+                    </div>
+                    <div class="word-count-info" id="review-word-count-info">
+                        <span class="reviewable-words">可复习单词: <strong id="review-available-words">0</strong></span>
+                    </div>
+                    <p class="page-subtitle">根据艾宾浩斯遗忘曲线，今天有 <strong id="review-total">0</strong> 个单词需要复习</p>
+                </header>
+
+                <!-- 复习模式选择 -->
+                <div class="review-modes" id="review-modes">
+                    <div class="mode-card" data-review-mode="pronunciation">
+                        <div class="mode-icon">🔊</div>
+                        <h3>读音识别</h3>
+                        <p>听发音，选择正确单词</p>
+                    </div>
+                    <div class="mode-card" data-review-mode="en-to-cn">
+                        <div class="mode-icon">🇨🇳</div>
+                        <h3>英译汉</h3>
+                        <p>看英文，选择中文释义</p>
+                    </div>
+                    <div class="mode-card" data-review-mode="cn-to-en">
+                        <div class="mode-icon">🔤</div>
+                        <h3>汉译英</h3>
+                        <p>看中文，拼写英文单词</p>
+                    </div>
+                </div>
+
+                <!-- 复习答题区 -->
+                <div class="review-container hidden" id="review-container">
+                    <div class="timer-display" id="review-timer-display">
+                        <span class="timer-icon">⏱️</span>
+                        <span class="timer-countdown" id="review-countdown">10</span>
+                        <span class="timer-label">秒</span>
+                    </div>
+
+                    <div class="review-card" id="review-card">
+                        <!-- 读音识别模式 -->
+                        <div id="pronunciation-mode" class="review-mode-content hidden">
+                            <div class="pronunciation-section">
+                                <button class="big-audio-btn" id="review-play-pronunciation">
+                                    <span class="audio-icon">🔊</span>
+                                    <span class="audio-text">点击播放</span>
+                                </button>
+                                <p class="pronunciation-hint">听发音，选择正确的单词</p>
+                            </div>
+                            <div class="options-grid" id="pronunciation-options"></div>
+                        </div>
+
+                        <!-- 英译汉模式 -->
+                        <div id="en-to-cn-mode" class="review-mode-content hidden">
+                            <div class="review-word-section">
+                                <h2 class="review-word" id="en-to-cn-word">单词</h2>
+                                <button class="audio-btn" id="review-play-audio">
+                                    <span class="audio-icon">🔊</span>
+                                </button>
+                            </div>
+                            <p class="review-phonetic" id="en-to-cn-phonetic"></p>
+                            <div class="options-grid" id="en-to-cn-options"></div>
+                        </div>
+
+                        <!-- 汉译英模式 -->
+                        <div id="cn-to-en-mode" class="review-mode-content hidden">
+                            <div class="cn-to-en-section">
+                                <h3 class="cn-meaning" id="cn-to-en-meaning">中文释义</h3>
+                                <p class="cn-hint">根据中文意思拼写英文单词</p>
+                            </div>
+                            <div class="review-answer-section">
+                                <input type="text" class="spelling-input" id="spelling-input" placeholder="输入英文单词...">
+                                <div class="meaning-preview hidden" id="meaning-preview"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="review-actions">
+                        <button class="action-btn btn-show" id="btn-show-answer">
+                            <span>显示答案</span>
+                        </button>
+                        <button class="action-btn btn-hard hidden" id="review-btn-hard">
+                            <span class="btn-icon">😰</span>
+                            <span>模糊/忘记</span>
+                        </button>
+                        <button class="action-btn btn-easy hidden" id="review-btn-easy">
+                            <span class="btn-icon">😊</span>
+                            <span>记得清楚</span>
+                        </button>
+                        <button class="action-btn btn-secondary hidden" id="review-btn-next">
+                            <span>下一题 →</span>
+                        </button>
+                    </div>
+
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="review-progress"></div>
+                        <span class="progress-text"><span id="review-current">0</span> / <span id="review-total-num">0</span></span>
+                    </div>
+
+                    <button class="btn-outline" id="btn-change-mode" style="margin-top: 20px;">切换复习模式</button>
+                </div>
+
+                <div class="empty-state hidden" id="review-empty">
+                    <div class="empty-icon">🎉</div>
+                    <h3>今天没有需要复习的单词！</h3>
+                    <p>去"学习新词"页面学习更多单词吧</p>
+                </div>
+            </section>
+
+            <!-- 难词挑战页面 -->
+            <section class="page" id="page-hard-words">
+                <header class="page-header">
+                    <h1>难词挑战 🔥</h1>
+                    <div class="wordbank-selector">
+                        <label>挑战数量：</label>
+                        <div class="number-input small">
+                            <button class="btn-decrease" onclick="App.adjustHardWordsCount(-1)">-</button>
+                            <input type="number" id="hardwords-count-input" value="10" min="1" max="30">
+                            <button class="btn-increase" onclick="App.adjustHardWordsCount(1)">+</button>
+                        </div>
+                    </div>
+                    <div class="word-count-info" id="hardwords-count-info">
+                        <span class="hard-total">难词总数: <strong id="hardwords-total-count-display">0</strong></span>
+                    </div>
+                    <p class="page-subtitle">连续复习三次没通过的单词，需要连续三次答对才能解锁</p>
+                </header>
+
+                <div class="review-container" id="hard-words-container">
+                    <div class="hard-words-info">
+                        <div class="info-cards">
+                            <div class="info-card">
+                                <span class="info-number" id="hard-total-count">0</span>
+                                <span class="info-label">难词总数</span>
+                            </div>
+                            <div class="info-card">
+                                <span class="info-number" id="hard-current-progress">0</span>
+                                <span class="info-label">当前进度</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timer-display" id="hard-timer-display">
+                        <span class="timer-icon">⏱️</span>
+                        <span class="timer-countdown" id="hard-countdown">10</span>
+                        <span class="timer-label">秒</span>
+                    </div>
+
+                    <div class="review-card" id="hard-word-card">
+                        <div class="hard-word-header">
+                            <span class="hard-badge">难词</span>
+                            <span class="progress-indicator" id="hard-progress-indicator">进度: 0/3</span>
+                        </div>
+                        <div class="review-word-section">
+                            <h2 class="review-word" id="hard-word-text">单词</h2>
+                            <button class="audio-btn" id="hard-play-audio">
+                                <span class="audio-icon">🔊</span>
+                            </button>
+                        </div>
+                        <div class="review-answer-section" id="hard-answer-section">
+                            <input type="text" class="spelling-input" id="hard-spelling-input" placeholder="尝试拼写这个单词...">
+                            <div class="meaning-preview hidden" id="hard-meaning-preview"></div>
+                        </div>
+                    </div>
+
+                    <div class="review-actions">
+                        <button class="action-btn btn-show" id="hard-btn-show">
+                            <span>显示答案</span>
+                        </button>
+                        <button class="action-btn btn-hard hidden" id="hard-btn-wrong">
+                            <span class="btn-icon">😰</span>
+                            <span>还是不会</span>
+                        </button>
+                        <button class="action-btn btn-easy hidden" id="hard-btn-correct">
+                            <span class="btn-icon">😊</span>
+                            <span>记住了</span>
+                        </button>
+                    </div>
+
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="hard-progress-fill"></div>
+                        <span class="progress-text"><span id="hard-current">0</span> / <span id="hard-total">0</span></span>
+                    </div>
+                </div>
+
+                <div class="empty-state hidden" id="hard-words-empty">
+                    <div class="empty-icon">🎊</div>
+                    <h3>太棒了！没有难词了</h3>
+                    <p>你已经攻克了所有难词，继续保持！</p>
+                </div>
+            </section>
+
+            <!-- 测试页面 -->
+            <section class="page" id="page-test">
+                <header class="page-header">
+                    <h1>单词测试</h1>
+                    <div class="wordbank-selector">
+                        <label>选择词库：</label>
+                        <select id="test-wordbank-select">
+                            <option value="all">全部词库</option>
+                            <option value="pet">PET (剑桥B1)</option>
+                            <option value="elementary">小学</option>
+                            <option value="middle">初中</option>
+                            <option value="high">高中</option>
+                            <option value="cet4">四级</option>
+                            <option value="cet6">六级</option>
+                            <optgroup label="子词库" id="test-sublibrary-group">
+                            </optgroup>
+                        </select>
+                    </div>
+                    <div class="wordbank-selector">
+                        <label>测试数量：</label>
+                        <div class="number-input small">
+                            <button class="btn-decrease" onclick="App.adjustTestCount(-1)">-</button>
+                            <input type="number" id="test-count-input" value="10" min="5" max="30">
+                            <button class="btn-increase" onclick="App.adjustTestCount(1)">+</button>
+                        </div>
+                    </div>
+                    <div class="word-count-info" id="test-word-count-info">
+                        <span class="learned-count">已学单词: <strong id="test-learned-count-display">0</strong></span>
+                        <span class="available-test">可测试: <strong id="test-available-count">0</strong></span>
+                    </div>
+                    <p class="page-subtitle">选择测试模式开始挑战</p>
+                </header>
+
+                <div class="test-modes">
+                    <div class="mode-card" data-mode="choice">
+                        <div class="mode-icon">🔘</div>
+                        <h3>选择释义</h3>
+                        <p>看单词选正确的中文释义</p>
+                    </div>
+                    <div class="mode-card" data-mode="spelling">
+                        <div class="mode-icon">✏️</div>
+                        <h3>听写拼写</h3>
+                        <p>根据释义拼写完整单词</p>
+                    </div>
+                    <div class="mode-card" data-mode="match">
+                        <div class="mode-icon">🎯</div>
+                        <h3>单词配对</h3>
+                        <p>将英文单词和中文释义配对</p>
+                    </div>
+                </div>
+
+                <div class="test-area hidden" id="test-area">
+                    <div class="test-progress">
+                        <span>题目 <span id="test-current">1</span> / <span id="test-total">10</span></span>
+                    </div>
+                    <div class="test-question" id="test-question"></div>
+                    <div class="test-options" id="test-options"></div>
+                    <div class="test-result hidden" id="test-result"></div>
+                </div>
+
+                <div class="test-summary hidden" id="test-summary">
+                    <div class="score-circle">
+                        <span class="score-value" id="test-score">0</span>
+                        <span class="score-label">分</span>
+                    </div>
+                    <p class="score-message" id="score-message">继续努力！</p>
+                    <button class="btn-primary" id="btn-restart-test">再测一次</button>
+                    <button class="btn-secondary" id="btn-back-modes">返回选择</button>
+                </div>
+            </section>
+
+            <!-- 游戏页面 -->
+            <section class="page" id="page-games">
+                <header class="page-header">
+                    <h1>记忆游戏</h1>
+                    <div class="wordbank-selector">
+                        <label>选择词库：</label>
+                        <select id="games-wordbank-select">
+                            <option value="all">全部词库</option>
+                            <option value="pet">PET (剑桥B1)</option>
+                            <option value="elementary">小学</option>
+                            <option value="middle">初中</option>
+                            <option value="high">高中</option>
+                            <option value="cet4">四级</option>
+                            <option value="cet6">六级</option>
+                            <optgroup label="子词库" id="games-sublibrary-group">
+                            </optgroup>
+                        </select>
+                    </div>
+                    <div class="wordbank-selector">
+                        <label>游戏单词数：</label>
+                        <div class="number-input small">
+                            <button class="btn-decrease" onclick="App.adjustGameCount(-1)">-</button>
+                            <input type="number" id="games-count-input" value="8" min="4" max="16">
+                            <button class="btn-increase" onclick="App.adjustGameCount(1)">+</button>
+                        </div>
+                    </div>
+
+                    <div class="word-count-info" id="games-word-count-info">
+                        <span class="learned-count">已学单词: <strong id="games-learned-count-display">0</strong></span>
+                        <span class="available-game">可游戏: <strong id="games-available-count">0</strong></span>
+                    </div>
+                    <p class="page-subtitle">边玩边学，轻松记忆</p>
+                </header>
+
+                <div class="games-grid">
+                    <div class="game-card" data-game="memory">
+                        <div class="game-preview">
+                            <div class="memory-preview">
+                                <div class="mini-card">A</div>
+                                <div class="mini-card">B</div>
+                                <div class="mini-card">?</div>
+                            </div>
+                        </div>
+                        <h3>记忆翻牌</h3>
+                        <p>翻转卡片，配对单词和释义</p>
+                        <button class="btn-play">开始游戏</button>
+                    </div>
+
+                    <div class="game-card" data-game="speed">
+                        <div class="game-preview">
+                            <div class="speed-preview">⚡ 60s</div>
+                        </div>
+                        <h3>极速挑战</h3>
+                        <p>60秒内尽可能多地认识单词</p>
+                        <button class="btn-play">开始游戏</button>
+                    </div>
+
+                    <div class="game-card" data-game="wordle">
+                        <div class="game-preview">
+                            <div class="wordle-preview">
+                                <div class="letter correct">W</div>
+                                <div class="letter">O</div>
+                                <div class="letter present">R</div>
+                                <div class="letter">D</div>
+                            </div>
+                        </div>
+                        <h3>单词猜猜猜</h3>
+                        <p>Wordle风格猜单词游戏</p>
+                        <button class="btn-play">开始游戏</button>
+                    </div>
+
+                    <div class="game-card" data-game="scramble">
+                        <div class="game-preview">
+                            <div class="scramble-preview">
+                                <div class="scramble-letter">P</div>
+                                <div class="scramble-letter">P</div>
+                                <div class="scramble-letter">L</div>
+                                <div class="scramble-letter">A</div>
+                                <div class="scramble-letter">E</div>
+                            </div>
+                        </div>
+                        <h3>字母排序</h3>
+                        <p>将乱序字母重新排列成正确单词</p>
+                        <button class="btn-play">开始游戏</button>
+                    </div>
+
+                    <div class="game-card" data-game="sort">
+                        <div class="game-preview">
+                            <div class="sort-preview">
+                                <div class="sort-box">🐱 动物</div>
+                                <div class="sort-box">🍎 食物</div>
+                            </div>
+                        </div>
+                        <h3>单词分类</h3>
+                        <p>将单词拖拽到正确的类别中</p>
+                        <button class="btn-play">开始游戏</button>
+                    </div>
+
+                    <div class="game-card" data-game="tower">
+                        <div class="game-preview">
+                            <div class="tower-preview">
+                                <div class="tower-block">🏆</div>
+                                <div class="tower-block"></div>
+                                <div class="tower-block"></div>
+                                <div class="tower-base"></div>
+                            </div>
+                        </div>
+                        <h3>单词塔</h3>
+                        <p>答对单词建塔，连续答错塔会倒塌</p>
+                        <button class="btn-play">开始游戏</button>
+                    </div>
+                </div>
+
+                <!-- 游戏模态框 -->
+                <div class="game-modal hidden" id="game-modal">
+                    <div class="game-content">
+                        <button class="close-btn" id="close-game">×</button>
+                        <div class="game-area" id="game-area"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 统计页面 -->
+            <section class="page" id="page-progress">
+                <header class="page-header">
+                    <h1>学习统计</h1>
+                </header>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon">📚</div>
+                        <div class="stat-info">
+                            <span class="stat-number" id="stat-total-learned">0</span>
+                            <span class="stat-desc">累计学习单词</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">🔥</div>
+                        <div class="stat-info">
+                            <span class="stat-number" id="stat-streak">0</span>
+                            <span class="stat-desc">连续学习天数</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">📅</div>
+                        <div class="stat-info">
+                            <span class="stat-number" id="stat-today">0</span>
+                            <span class="stat-desc">今日学习</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">🎯</div>
+                        <div class="stat-info">
+                            <span class="stat-number" id="stat-accuracy">0%</span>
+                            <span class="stat-desc">测试正确率</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="chart-section">
+                    <h3>学习趋势（最近7天）</h3>
+                    <div class="chart-container">
+                        <canvas id="learning-chart"></canvas>
+                    </div>
+                </div>
+
+                <div class="word-list-section">
+                    <h3>已学单词列表</h3>
+                    <div class="word-filters">
+                        <button class="filter-btn active" data-filter="all">全部</button>
+                        <button class="filter-btn" data-filter="mastered">已掌握</button>
+                        <button class="filter-btn" data-filter="learning">学习中</button>
+                    </div>
+                    <div class="word-list" id="word-list"></div>
+                </div>
+            </section>
+
+            <!-- 设置页面 -->
+            <section class="page" id="page-settings">
+                <header class="page-header">
+                    <h1>设置</h1>
+                </header>
+
+                <div class="settings-section">
+                    <h3>每日学习目标</h3>
+                    <div class="setting-item">
+                        <label>新词数量</label>
+                        <div class="number-input">
+                            <button class="btn-decrease">-</button>
+                            <input type="number" id="daily-new" value="10" min="5" max="50">
+                            <button class="btn-increase">+</button>
+                        </div>
+                    </div>
+                    <div class="setting-item">
+                        <label>复习数量上限</label>
+                        <div class="number-input">
+                            <button class="btn-decrease">-</button>
+                            <input type="number" id="daily-review" value="50" min="20" max="200">
+                            <button class="btn-increase">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="settings-section">
+                    <h3>学习偏好</h3>
+                    <div class="setting-item">
+                        <label>自动播放发音</label>
+                        <label class="toggle">
+                            <input type="checkbox" id="auto-play">
+                            <span class="toggle-slider"></span>
+                        </label>
+                    </div>
+                    <div class="setting-item">
+                        <label>英式/美式发音</label>
+                        <select id="accent-select">
+                            <option value="en-US">美式发音</option>
+                            <option value="en-GB">英式发音</option>
+                        </select>
+                    </div>
+                    <div class="setting-item">
+                        <label>单词难度</label>
+                        <select id="level-select">
+                            <option value="all">全部</option>
+                            <option value="elementary">小学</option>
+                            <option value="middle">初中</option>
+                            <option value="high">高中</option>
+                            <option value="pet">PET (剑桥B1)</option>
+                            <option value="cet4">四级</option>
+                            <option value="cet6">六级</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="settings-section">
+                    <h3>数据管理</h3>
+                    <div class="setting-item">
+                        <label>导出学习数据</label>
+                        <button class="btn-outline" id="btn-export">导出</button>
+                    </div>
+                    <div class="setting-item">
+                        <label>导入学习数据</label>
+                        <input type="file" id="btn-import" accept=".json" hidden>
+                        <button class="btn-outline" onclick="document.getElementById('btn-import').click()">导入</button>
+                    </div>
+                    <div class="setting-item danger">
+                        <label>重置所有数据</label>
+                        <button class="btn-danger" id="btn-reset">重置</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- 通知提示 -->
+    <div class="toast" id="toast"></div>
+
+    <script src="words-data.js"></script>
+    <script src="storage.js"></script>
+    <script src="algorithm.js"></script>
+    <script src="games.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

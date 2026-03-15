@@ -1,0 +1,812 @@
+[
+  {
+    "word": "natural resources",
+    "phonetic": "",
+    "meaning": "自然资源",
+    "example": "We must protect our natural resources for future generations.",
+    "exampleCn": "我们必须为后代保护自然资源。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "资源",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "renewable energy",
+    "phonetic": "",
+    "meaning": "可再生能源",
+    "example": "Solar and wind are forms of renewable energy.",
+    "exampleCn": "太阳能和风能是可再生能源的形式。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "资源",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "fossil fuels",
+    "phonetic": "",
+    "meaning": "化石燃料",
+    "example": "Burning fossil fuels releases carbon dioxide into the atmosphere.",
+    "exampleCn": "燃烧化石燃料会向大气中释放二氧化碳。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "资源",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "solar power",
+    "phonetic": "",
+    "meaning": "太阳能",
+    "example": "Many households are switching to solar power to save money.",
+    "exampleCn": "许多家庭正在转向太阳能以节省开支。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "资源",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "wind power",
+    "phonetic": "",
+    "meaning": "风能",
+    "example": "Wind power is becoming cheaper and more efficient.",
+    "exampleCn": "风能正变得越来越便宜和高效。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "资源",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "hydroelectric power",
+    "phonetic": "",
+    "meaning": "水能",
+    "example": "Hydroelectric power uses the energy of flowing water.",
+    "exampleCn": "水力发电利用流动水的能量。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "资源",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "clean air",
+    "phonetic": "",
+    "meaning": "清洁空气",
+    "example": "Everyone deserves access to clean air.",
+    "exampleCn": "每个人都应该享有清洁空气。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "资源",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "clean water",
+    "phonetic": "",
+    "meaning": "清洁水源",
+    "example": "Clean water is essential for human health.",
+    "exampleCn": "清洁的水对人类健康至关重要。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "资源",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "fresh water",
+    "phonetic": "",
+    "meaning": "淡水",
+    "example": "Fresh water is scarce in many parts of the world.",
+    "exampleCn": "在世界许多地方淡水是稀缺的。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "资源",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "wildlife",
+    "phonetic": "",
+    "meaning": "野生动物",
+    "example": "The national park is home to diverse wildlife.",
+    "exampleCn": "这个国家公园是各种野生动物的家园。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "资源",
+      "名词"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "habitat",
+    "phonetic": "",
+    "meaning": "栖息地",
+    "example": "The rainforest provides habitat for millions of species.",
+    "exampleCn": "雨林为数百万物种提供栖息地。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "资源",
+      "名词"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "precious fuels",
+    "phonetic": "",
+    "meaning": "珍贵燃料",
+    "example": "Wood and coal are precious fuels that we should use wisely.",
+    "exampleCn": "木材和煤是珍贵燃料，我们应该明智使用。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "资源",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "organic vegetables",
+    "phonetic": "",
+    "meaning": "有机蔬菜",
+    "example": "Organic vegetables are grown without chemical pesticides.",
+    "exampleCn": "有机蔬菜种植不使用化学农药。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "资源",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "local farms",
+    "phonetic": "",
+    "meaning": "本地农场",
+    "example": "Buying from local farms supports the community economy.",
+    "exampleCn": "从本地农场购买支持社区经济。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "资源",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "spare land",
+    "phonetic": "",
+    "meaning": "闲置土地",
+    "example": "Spare land in the city can be turned into community gardens.",
+    "exampleCn": "城市中的闲置土地可以变成社区花园。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "资源",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "pollution",
+    "phonetic": "",
+    "meaning": "污染",
+    "example": "Air pollution causes respiratory diseases in many cities.",
+    "exampleCn": "空气污染在许多城市导致呼吸道疾病。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "问题",
+      "名词"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "single-use plastics",
+    "phonetic": "",
+    "meaning": "一次性塑料",
+    "example": "Single-use plastics are a major source of ocean pollution.",
+    "exampleCn": "一次性塑料是海洋污染的主要来源。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "问题",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "plastic waste",
+    "phonetic": "",
+    "meaning": "塑料垃圾",
+    "example": "Plastic waste takes hundreds of years to decompose.",
+    "exampleCn": "塑料垃圾需要数百年才能分解。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "问题",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "litter",
+    "phonetic": "",
+    "meaning": "乱扔垃圾",
+    "example": "Please do not litter; use the trash bins provided.",
+    "exampleCn": "请不要乱扔垃圾，使用提供的垃圾桶。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "问题",
+      "名词"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "rubbish / trash",
+    "phonetic": "",
+    "meaning": "垃圾",
+    "example": "We should reduce the amount of rubbish / trash we produce.",
+    "exampleCn": "我们应该减少产生的垃圾量。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "问题",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "climate change",
+    "phonetic": "",
+    "meaning": "气候变化",
+    "example": "Climate change is causing more frequent extreme weather events.",
+    "exampleCn": "气候变化正在导致更频繁的极端天气事件。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "问题",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "global warming",
+    "phonetic": "",
+    "meaning": "全球变暖",
+    "example": "Global warming is melting polar ice caps.",
+    "exampleCn": "全球变暖正在融化极地冰盖。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "问题",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "deforestation",
+    "phonetic": "",
+    "meaning": "森林砍伐",
+    "example": "Deforestation threatens biodiversity around the world.",
+    "exampleCn": "森林砍伐威胁着全球的生物多样性。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "问题",
+      "名词"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "endangered animals / species",
+    "phonetic": "",
+    "meaning": "濒危动物 / 物种",
+    "example": "Many endangered species need immediate protection.",
+    "exampleCn": "许多濒危物种需要立即保护。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "问题",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "loss of habitat",
+    "phonetic": "",
+    "meaning": "栖息地丧失",
+    "example": "Loss of habitat is the main threat to wildlife survival.",
+    "exampleCn": "栖息地丧失是对野生动物生存的主要威胁。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "问题",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "hunting",
+    "phonetic": "",
+    "meaning": "狩猎",
+    "example": "Illegal hunting has reduced the tiger population dramatically.",
+    "exampleCn": "非法狩猎大幅减少了老虎的数量。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "问题",
+      "名词"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "waste",
+    "phonetic": "",
+    "meaning": "浪费",
+    "example": "Food waste is a serious problem in developed countries.",
+    "exampleCn": "食物浪费是发达国家的一个严重问题。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "问题",
+      "名词"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "traffic jams",
+    "phonetic": "",
+    "meaning": "交通拥堵",
+    "example": "Traffic jams contribute to air pollution in big cities.",
+    "exampleCn": "交通拥堵加剧大城市的空气污染。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "问题",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "smog",
+    "phonetic": "",
+    "meaning": "烟雾",
+    "example": "Smog makes it difficult to breathe on polluted days.",
+    "exampleCn": "烟雾使得污染天气难以呼吸。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "问题",
+      "名词"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "lung infections",
+    "phonetic": "",
+    "meaning": "肺部感染",
+    "example": "Air pollution can cause serious lung infections.",
+    "exampleCn": "空气污染可能导致严重的肺部感染。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "问题",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "eye infections",
+    "phonetic": "",
+    "meaning": "眼部感染",
+    "example": "Dust and pollution may lead to eye infections.",
+    "exampleCn": "灰尘和污染可能导致眼部感染。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "问题",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "extinct",
+    "phonetic": "",
+    "meaning": "灭绝",
+    "example": "Many species go extinct every year due to human activities.",
+    "exampleCn": "由于人类活动，每年都有许多物种灭绝。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "问题",
+      "名词"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "flood",
+    "phonetic": "",
+    "meaning": "洪水",
+    "example": "Heavy rains caused a severe flood in the region.",
+    "exampleCn": "暴雨在该地区造成严重洪水。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "问题",
+      "名词"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "use renewable energy",
+    "phonetic": "",
+    "meaning": "使用可再生能源",
+    "example": "Governments should encourage people to use renewable energy.",
+    "exampleCn": "政府应该鼓励人们使用可再生能源。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "解决方案",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "save energy / water",
+    "phonetic": "",
+    "meaning": "节约能源 / 水",
+    "example": "We should save energy / water in our daily lives.",
+    "exampleCn": "我们应该在日常生活中节约能源/水。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "解决方案",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "reduce waste",
+    "phonetic": "",
+    "meaning": "减少浪费",
+    "example": "Businesses need to find ways to reduce waste.",
+    "exampleCn": "企业需要找到减少浪费的方法。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "解决方案",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "reuse things",
+    "phonetic": "",
+    "meaning": "重复使用",
+    "example": "It is important to reuse things instead of throwing them away.",
+    "exampleCn": "重复使用物品而不是扔掉它们很重要。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "解决方案",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "recycle paper / plastic / glass",
+    "phonetic": "",
+    "meaning": "回收利用",
+    "example": "We can recycle paper / plastic / glass to protect the environment.",
+    "exampleCn": "我们可以回收纸张/塑料/玻璃来保护环境。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "解决方案",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "ban single-use plastics",
+    "phonetic": "",
+    "meaning": "禁止一次性塑料",
+    "example": "Many countries have decided to ban single-use plastics.",
+    "exampleCn": "许多国家已决定禁止一次性塑料。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "解决方案",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "set up environmental organizations",
+    "phonetic": "",
+    "meaning": "成立环保组织",
+    "example": "Communities can set up environmental organizations to promote awareness.",
+    "exampleCn": "社区可以成立环保组织来提高意识。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "解决方案",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "plant trees / vegetables",
+    "phonetic": "",
+    "meaning": "种树 / 种植蔬菜",
+    "example": "Schools encourage students to plant trees / vegetables.",
+    "exampleCn": "学校鼓励学生种树/种植蔬菜。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "解决方案",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "use energy-saving light bulbs",
+    "phonetic": "",
+    "meaning": "使用节能灯泡",
+    "example": "You can use energy-saving light bulbs to reduce electricity consumption.",
+    "exampleCn": "你可以使用节能灯泡来减少电力消耗。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "解决方案",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "use public transport / bicycles",
+    "phonetic": "",
+    "meaning": "乘坐公共交通 / 骑自行车",
+    "example": "It is better to use public transport / bicycles than drive cars.",
+    "exampleCn": "使用公共交通/骑自行车比开车更好。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "解决方案",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "create car-free zones",
+    "phonetic": "",
+    "meaning": "设立无车区",
+    "example": "The city plans to create car-free zones in the downtown area.",
+    "exampleCn": "该市计划在市中心创建无车区。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "解决方案",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "build pedestrian areas / cycleways",
+    "phonetic": "",
+    "meaning": "建设步行区 / 自行车道",
+    "example": "We need to build pedestrian areas / cycleways for safer transport.",
+    "exampleCn": "我们需要建设步行区/自行车道以实现更安全的交通。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "解决方案",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "use environmentally-friendly materials",
+    "phonetic": "",
+    "meaning": "使用环保材料",
+    "example": "Manufacturers should use environmentally-friendly materials.",
+    "exampleCn": "制造商应该使用环保材料。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "解决方案",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "pass stricter laws",
+    "phonetic": "",
+    "meaning": "出台更严格的法律",
+    "example": "The government needs to pass stricter laws on pollution.",
+    "exampleCn": "政府需要通过更严格的污染法规。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "解决方案",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "raise awareness",
+    "phonetic": "",
+    "meaning": "提高环保意识",
+    "example": "Educational campaigns help raise awareness about environmental issues.",
+    "exampleCn": "教育活动有助于提高对环境问题的认识。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "解决方案",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "clean up the environment / riverbanks",
+    "phonetic": "",
+    "meaning": "清理环境 / 河岸",
+    "example": "Volunteers work hard to clean up the environment / riverbanks.",
+    "exampleCn": "志愿者努力清理环境/河岸。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "解决方案",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "use sealed stoves",
+    "phonetic": "",
+    "meaning": "使用密封炉灶",
+    "example": "Rural families can use sealed stoves to reduce indoor air pollution.",
+    "exampleCn": "农村家庭可以使用密封炉灶来减少室内空气污染。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "解决方案",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "camera trap programmes",
+    "phonetic": "",
+    "meaning": "相机陷阱项目",
+    "example": "Camera trap programmes help monitor endangered wildlife.",
+    "exampleCn": "相机陷阱项目帮助监测濒危野生动物。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "解决方案",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "incredible edible projects",
+    "phonetic": "",
+    "meaning": "可食用城市项目",
+    "example": "Incredible edible projects encourage urban gardening.",
+    "exampleCn": "可食用城市项目鼓励城市园艺。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "解决方案",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "protect wildlife / habitats",
+    "phonetic": "",
+    "meaning": "保护野生动物 / 栖息地",
+    "example": "National parks work to protect wildlife / habitats.",
+    "exampleCn": "国家公园致力于保护野生动物/栖息地。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "解决方案",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "never give up campaigning",
+    "phonetic": "",
+    "meaning": "坚持环保行动",
+    "example": "Environmental activists never give up campaigning for change.",
+    "exampleCn": "环保活动家永不放弃为变革而行动。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "解决方案",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  }
+]

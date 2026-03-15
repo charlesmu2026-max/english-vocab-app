@@ -1,0 +1,812 @@
+[
+  {
+    "word": "natural resources",
+    "phonetic": "",
+    "meaning": "自然资源",
+    "example": "We must protect our natural resources.",
+    "exampleCn": "我们必须保护我们的自然资源。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "资源",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "renewable energy",
+    "phonetic": "",
+    "meaning": "可再生能源",
+    "example": "Solar and wind are types of renewable energy.",
+    "exampleCn": "太阳能和风能是可再生能源的类型。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "资源",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "fossil fuels",
+    "phonetic": "",
+    "meaning": "化石燃料",
+    "example": "Burning fossil fuels causes air pollution.",
+    "exampleCn": "燃烧化石燃料会造成空气污染。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "资源",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "solar power",
+    "phonetic": "",
+    "meaning": "太阳能",
+    "example": "Many homes now use solar power.",
+    "exampleCn": "许多家庭现在使用太阳能。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "资源",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "wind power",
+    "phonetic": "",
+    "meaning": "风能",
+    "example": "Wind power is a clean source of energy.",
+    "exampleCn": "风能是一种清洁能源。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "资源",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "hydroelectric power",
+    "phonetic": "",
+    "meaning": "水能",
+    "example": "Hydroelectric power comes from water.",
+    "exampleCn": "水力发电来自水。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "资源",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "clean air",
+    "phonetic": "",
+    "meaning": "清洁空气",
+    "example": "Everyone has the right to clean air.",
+    "exampleCn": "每个人都有享受清洁空气的权利。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "资源",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "clean water",
+    "phonetic": "",
+    "meaning": "清洁水源",
+    "example": "Clean water is essential for life.",
+    "exampleCn": "清洁的水对生命至关重要。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "资源",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "fresh water",
+    "phonetic": "",
+    "meaning": "淡水",
+    "example": "Fresh water is becoming scarce.",
+    "exampleCn": "淡水正变得稀缺。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "资源",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "wildlife",
+    "phonetic": "",
+    "meaning": "野生动物",
+    "example": "We need to protect wildlife in the area.",
+    "exampleCn": "我们需要保护该地区的野生动物。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "资源",
+      "名词"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "habitat",
+    "phonetic": "",
+    "meaning": "栖息地",
+    "example": "The forest is the natural habitat of many animals.",
+    "exampleCn": "这片森林是许多动物的自然栖息地。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "资源",
+      "名词"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "precious fuels",
+    "phonetic": "",
+    "meaning": "珍贵燃料",
+    "example": "We need to protect precious fuels for future generations.",
+    "exampleCn": "我们需要为后代保护珍贵燃料。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "资源",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "organic vegetables",
+    "phonetic": "",
+    "meaning": "有机蔬菜",
+    "example": "She only buys organic vegetables.",
+    "exampleCn": "她只买有机蔬菜。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "资源",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "local farms",
+    "phonetic": "",
+    "meaning": "本地农场",
+    "example": "We need to protect local farms for future generations.",
+    "exampleCn": "我们需要为后代保护本地农场。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "资源",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "spare land",
+    "phonetic": "",
+    "meaning": "闲置土地",
+    "example": "We need to protect spare land for future generations.",
+    "exampleCn": "我们需要为后代保护闲置土地。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "资源",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "pollution",
+    "phonetic": "",
+    "meaning": "污染",
+    "example": "Air pollution is a serious problem in cities.",
+    "exampleCn": "空气污染是城市中的一个严重问题。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "问题",
+      "名词"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "single-use plastics",
+    "phonetic": "",
+    "meaning": "一次性塑料",
+    "example": "We should reduce single-use plastics.",
+    "exampleCn": "我们应该减少一次性塑料的使用。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "问题",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "plastic waste",
+    "phonetic": "",
+    "meaning": "塑料垃圾",
+    "example": "Plastic waste harms ocean life.",
+    "exampleCn": "塑料垃圾危害海洋生物。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "问题",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "litter",
+    "phonetic": "",
+    "meaning": "乱扔垃圾",
+    "example": "Please do not litter in the park.",
+    "exampleCn": "请不要在公园里乱扔垃圾。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "问题",
+      "名词"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "rubbish / trash",
+    "phonetic": "",
+    "meaning": "垃圾",
+    "example": "We need to protect rubbish / trash for future generations.",
+    "exampleCn": "我们需要为后代保护垃圾。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "问题",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "climate change",
+    "phonetic": "",
+    "meaning": "气候变化",
+    "example": "Climate change affects everyone on Earth.",
+    "exampleCn": "气候变化影响着地球上的每个人。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "问题",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "global warming",
+    "phonetic": "",
+    "meaning": "全球变暖",
+    "example": "Global warming is causing sea levels to rise.",
+    "exampleCn": "全球变暖正在导致海平面上升。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "问题",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "deforestation",
+    "phonetic": "",
+    "meaning": "森林砍伐",
+    "example": "Deforestation destroys animal habitats.",
+    "exampleCn": "森林砍伐破坏了动物栖息地。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "问题",
+      "名词"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "endangered animals / species",
+    "phonetic": "",
+    "meaning": "濒危动物 / 物种",
+    "example": "We need to protect endangered animals / species for future generations.",
+    "exampleCn": "我们需要为后代保护濒危动物 / 物种。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "问题",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "loss of habitat",
+    "phonetic": "",
+    "meaning": "栖息地丧失",
+    "example": "The forest is the natural habitat of many animals.",
+    "exampleCn": "这片森林是许多动物的自然栖息地。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "问题",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "hunting",
+    "phonetic": "",
+    "meaning": "狩猎",
+    "example": "We need to protect hunting for future generations.",
+    "exampleCn": "我们需要为后代保护狩猎。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "问题",
+      "名词"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "waste",
+    "phonetic": "",
+    "meaning": "浪费",
+    "example": "We need to protect waste for future generations.",
+    "exampleCn": "我们需要为后代保护浪费。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "问题",
+      "名词"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "traffic jams",
+    "phonetic": "",
+    "meaning": "交通拥堵",
+    "example": "We need to protect traffic jams for future generations.",
+    "exampleCn": "我们需要为后代保护交通拥堵。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "问题",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "smog",
+    "phonetic": "",
+    "meaning": "烟雾",
+    "example": "We need to protect smog for future generations.",
+    "exampleCn": "我们需要为后代保护烟雾。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "问题",
+      "名词"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "lung infections",
+    "phonetic": "",
+    "meaning": "肺部感染",
+    "example": "We need to protect lung infections for future generations.",
+    "exampleCn": "我们需要为后代保护肺部感染。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "问题",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "eye infections",
+    "phonetic": "",
+    "meaning": "眼部感染",
+    "example": "We need to protect eye infections for future generations.",
+    "exampleCn": "我们需要为后代保护眼部感染。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "问题",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "extinct",
+    "phonetic": "",
+    "meaning": "灭绝",
+    "example": "We need to protect extinct for future generations.",
+    "exampleCn": "我们需要为后代保护灭绝。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "问题",
+      "名词"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "flood",
+    "phonetic": "",
+    "meaning": "洪水",
+    "example": "We need to protect flood for future generations.",
+    "exampleCn": "我们需要为后代保护洪水。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "问题",
+      "名词"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "use renewable energy",
+    "phonetic": "",
+    "meaning": "使用可再生能源",
+    "example": "Solar and wind are types of renewable energy.",
+    "exampleCn": "太阳能和风能是可再生能源的类型。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "解决方案",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "save energy / water",
+    "phonetic": "",
+    "meaning": "节约能源 / 水",
+    "example": "We need to protect save energy / water for future generations.",
+    "exampleCn": "我们需要为后代保护节约能源 / 水。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "解决方案",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "reduce waste",
+    "phonetic": "",
+    "meaning": "减少浪费",
+    "example": "We need to protect reduce waste for future generations.",
+    "exampleCn": "我们需要为后代保护减少浪费。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "解决方案",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "reuse things",
+    "phonetic": "",
+    "meaning": "重复使用",
+    "example": "We need to protect reuse things for future generations.",
+    "exampleCn": "我们需要为后代保护重复使用。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "解决方案",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "recycle paper / plastic / glass",
+    "phonetic": "",
+    "meaning": "回收利用",
+    "example": "We should recycle paper and glass.",
+    "exampleCn": "我们应该回收纸张和玻璃。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "解决方案",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "ban single-use plastics",
+    "phonetic": "",
+    "meaning": "禁止一次性塑料",
+    "example": "We should reduce single-use plastics.",
+    "exampleCn": "我们应该减少一次性塑料的使用。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "解决方案",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "set up environmental organizations",
+    "phonetic": "",
+    "meaning": "成立环保组织",
+    "example": "We need to protect set up environmental organizations for future generations.",
+    "exampleCn": "我们需要为后代保护成立环保组织。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "解决方案",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "plant trees / vegetables",
+    "phonetic": "",
+    "meaning": "种树 / 种植蔬菜",
+    "example": "We need to protect plant trees / vegetables for future generations.",
+    "exampleCn": "我们需要为后代保护种树 / 种植蔬菜。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "解决方案",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "use energy-saving light bulbs",
+    "phonetic": "",
+    "meaning": "使用节能灯泡",
+    "example": "We need to protect use energy-saving light bulbs for future generations.",
+    "exampleCn": "我们需要为后代保护使用节能灯泡。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "解决方案",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "use public transport / bicycles",
+    "phonetic": "",
+    "meaning": "乘坐公共交通 / 骑自行车",
+    "example": "We need to protect use public transport / bicycles for future generations.",
+    "exampleCn": "我们需要为后代保护乘坐公共交通 / 骑自行车。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "解决方案",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "create car-free zones",
+    "phonetic": "",
+    "meaning": "设立无车区",
+    "example": "We need to protect create car-free zones for future generations.",
+    "exampleCn": "我们需要为后代保护设立无车区。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "解决方案",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "build pedestrian areas / cycleways",
+    "phonetic": "",
+    "meaning": "建设步行区 / 自行车道",
+    "example": "We need to protect build pedestrian areas / cycleways for future generations.",
+    "exampleCn": "我们需要为后代保护建设步行区 / 自行车道。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "解决方案",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "use environmentally-friendly materials",
+    "phonetic": "",
+    "meaning": "使用环保材料",
+    "example": "We need to protect use environmentally-friendly materials for future generations.",
+    "exampleCn": "我们需要为后代保护使用环保材料。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "解决方案",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "pass stricter laws",
+    "phonetic": "",
+    "meaning": "出台更严格的法律",
+    "example": "We need to protect pass stricter laws for future generations.",
+    "exampleCn": "我们需要为后代保护出台更严格的法律。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "解决方案",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "raise awareness",
+    "phonetic": "",
+    "meaning": "提高环保意识",
+    "example": "We need to protect raise awareness for future generations.",
+    "exampleCn": "我们需要为后代保护提高环保意识。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "解决方案",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "clean up the environment / riverbanks",
+    "phonetic": "",
+    "meaning": "清理环境 / 河岸",
+    "example": "We need to protect clean up the environment / riverbanks for future generations.",
+    "exampleCn": "我们需要为后代保护清理环境 / 河岸。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "解决方案",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "use sealed stoves",
+    "phonetic": "",
+    "meaning": "使用密封炉灶",
+    "example": "We need to protect use sealed stoves for future generations.",
+    "exampleCn": "我们需要为后代保护使用密封炉灶。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "解决方案",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "camera trap programmes",
+    "phonetic": "",
+    "meaning": "相机陷阱项目",
+    "example": "We need to protect camera trap programmes for future generations.",
+    "exampleCn": "我们需要为后代保护相机陷阱项目。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "解决方案",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "incredible edible projects",
+    "phonetic": "",
+    "meaning": "可食用城市项目",
+    "example": "We need to protect incredible edible projects for future generations.",
+    "exampleCn": "我们需要为后代保护可食用城市项目。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "解决方案",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "protect wildlife / habitats",
+    "phonetic": "",
+    "meaning": "保护野生动物 / 栖息地",
+    "example": "We need to protect wildlife in the area.",
+    "exampleCn": "我们需要保护该地区的野生动物。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "解决方案",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  },
+  {
+    "word": "never give up campaigning",
+    "phonetic": "",
+    "meaning": "坚持环保行动",
+    "example": "We need to protect never give up campaigning for future generations.",
+    "exampleCn": "我们需要为后代保护坚持环保行动。",
+    "level": "pet",
+    "tags": [
+      "环保",
+      "解决方案",
+      "短语"
+    ],
+    "subLibrary": "think2-u6-reading1",
+    "wordType": "背记"
+  }
+]
